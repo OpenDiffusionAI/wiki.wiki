@@ -8,4 +8,4 @@ Right now, hierachy is manually maintained by editing links in sub-pages.
 
 Top level pages:
 
-* [Infrastructure]
+* [[Infrastructure](https://github.com/OpenDiffusionAI/wiki/wiki/Infrastructure)]

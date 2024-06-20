@@ -9,6 +9,7 @@ Right now, hierachy is manually maintained by editing links in sub-pages.
 Top level pages:
 
 * [[Infrastructure](https://github.com/OpenDiffusionAI/wiki/wiki/Infrastructure)]
+* [[[Training tips]]]
 
 ## Other links
 

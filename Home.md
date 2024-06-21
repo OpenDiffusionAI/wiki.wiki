@@ -1,17 +1,21 @@
-Welcome to the Open Diffusion public wiki!
+### Welcome to Open Diffusion Public Wiki
 
-Please keep all page creations and edits respectful, responsible, and concise.
+**Important Guidelines**
 
-## Wiki table of Contents
+* Please keep all page creations and edits respectful, responsible, and concise.
+* Help us maintain a clean and organized wiki by following our guidelines.
 
-Right now, hierachy is manually maintained by editing links in sub-pages.
+**Explore Our Wiki**
 
-Top level pages:
+Our wiki is organized into top-level pages, which provide an overview of key topics. Click on a page to dive deeper:
 
-* [[Infrastructure](https://github.com/OpenDiffusionAI/wiki/wiki/Infrastructure)]
-* [[[Training tips]]]
+* **[[Infrastructure]]**: Learn about our technical infrastructure and how it supports our mission.
+* **[[Dataset]]**: Get answers to frequently asked questions about our datasets and auto captioning tools.
 
-## Other links
+**Stay Connected**
 
-* [[Reddit](https://www.reddit.com/r/Open_Diffusion/)]
-* [[HuggingFace](https://huggingface.co/opendiffusionai)]
+Join our community on various platforms:
+
+* [**Reddit**](https://reddit.com/r/open_diffusion): Engage with us on r/Open_Diffusion
+* [**HuggingFace**](https://hf.co/opendiffusionai): Check out our models/datasets @opendiffusionai
+* [**Discord**](https://discord.gg/2rZDJPGJ): Chat with us in the Open Diffusion server

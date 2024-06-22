@@ -1,19 +1,26 @@
-### Welcome to Open Diffusion Public Wiki
+# Welcome to Open Diffusion Wiki
 
 **Important Guidelines**
 
-* Please keep all page creations and edits respectful, responsible, and concise.
-* Help us maintain a clean and organized wiki by following our guidelines.
+> [!WARNING]
+> * Please keep all page creations and edits respectful, responsible, and concise.
+> * Help us maintain a clean and organized wiki by following our guidelines.
 
-**Explore Our Wiki**
+## Explore Our Wiki
 
-Our wiki is organized into top-level pages, which provide an overview of key topics. Click on a page to dive deeper:
-* **[`#steering`](wiki/Steering)**: About the project and our mission statement.
+Our wiki is organized into top-level pages, which provide an overview of key topics. Click on a page to dive deeper.
+
+### Product Teams
+
 * **[`#dataset`](wiki/Dataset)**: Get answers to frequently asked questions about our datasets and auto captioning tools.
 * **[`#website`](wiki/Website)**: About the Open Diffusion website and associated tooling.
+
+### Support Teams
+
+* **[`#steering`](wiki/Steering)**: About the project and our mission statement.
 * **[`#infra`](wiki/Infrastructure)**: Learn about our technical infrastructure and how it supports our mission.
 
-**Stay Connected**
+## Stay Connected
 
 Join our community on various platforms:
 

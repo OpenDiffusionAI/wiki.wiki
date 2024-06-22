@@ -1,0 +1,1 @@
+The purpose of the team would be to decide on and execute coherent vision of the [[Open Diffusion Mission Statement]].

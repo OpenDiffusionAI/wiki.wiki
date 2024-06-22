@@ -3,6 +3,8 @@
 >
 > Please note that this is subject to change as we are in the early stages and are taking feedback from the community and contributors.
 
+- [[Open Diffusion Mission Statement]]
+
 # Open Diffusion Mission Statement `DRAFT2`
 
 This document is designed not only as a Mission Statement for this project, but also as a set of guidelines for other Open Source AI Projects.

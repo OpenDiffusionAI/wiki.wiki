@@ -9,8 +9,8 @@
 
 Our wiki is organized into top-level pages, which provide an overview of key topics. Click on a page to dive deeper:
 
-* **[[Infrastructure]]**: Learn about our technical infrastructure and how it supports our mission.
 * **[[Dataset]]**: Get answers to frequently asked questions about our datasets and auto captioning tools.
+* **[[Infrastructure]]**: Learn about our technical infrastructure and how it supports our mission.
 
 **Stay Connected**
 

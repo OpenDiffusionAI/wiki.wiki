@@ -50,7 +50,6 @@ We are aware of the dangers that generative AI can pose and will try to mitigate
 
 Nothing in this section shall be construed as allowing models to be closed and offered incomplete or as a service on the grounds of safety. If a model is too unsafe to release under open terms, then it should not be developed or maintained by this organization.
 
-=======
 ## Funding
 
 We acknowledge that AI training is a highly capital-intensive endeavor, both in compute and in compensating specialized talant. However, it has been demonstrated time and time again that tapping venture capital or attempting to monetize models creates a series of perverse incentives that will degrade even the most well meaning organizations. We believe that open source is at its best when it is backed by volunteers donating their time and money freely and openly.

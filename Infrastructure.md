@@ -1,3 +1,20 @@
-# Infrastructure team home
+> [!NOTE]
+>
+> The project is in early stages. The infrastructure details are subject to change rapidly in response to requirement from product teams.
 
-This is just an example of a new page at present.
+## Project Infrastructure Assets
+
+- Document Management
+  - **[Open Diffusion Wiki](https://github.com/OpenDiffusionAI/wiki/wiki/)**
+  - Ephemeral Google Docs for quick online collaboration between team members - these *should be* converted to Markdown/Wiki document
+- Collaboration and Discourse
+  - [`r/Open_Diffusion`](https://www.reddit.com/r/Open_Diffusion/)
+  - [Discord](https://discord.gg/2rZDJPGJ)
+- Project Management
+  - `github.com/OpenDiffusionAI` > Repositories > Projects+Issues
+- Source Code Management
+  - [`github.com/OpenDiffusionAI`](https://github.com/OpenDiffusionAI)
+- Artifact Management
+  - [`huggingface.co/opendiffusionai`](https://huggingface.co/opendiffusionai) - for DataSets and Models
+  - `github.com/OpenDiffusionAI` > Repositories > Releases - for Binaries
+  - `ghcr.io` - for Container Images

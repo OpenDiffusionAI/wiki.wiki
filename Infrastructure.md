@@ -11,12 +11,13 @@
   - [`r/Open_Diffusion`](https://www.reddit.com/r/Open_Diffusion/)
   - [Discord](https://discord.gg/2rZDJPGJ)
 - Project Management
-  - `github.com/OpenDiffusionAI` > Repositories > Projects+Issues
+  - [`github.com/OpenDiffusionAI`](https://github.com/OpenDiffusionAI) > Projects (cross-team projects)
+  - [`github.com/OpenDiffusionAI`](https://github.com/OpenDiffusionAI) > Repositories > Issues (team tasks and issues)
 - Source Code Management
-  - [`github.com/OpenDiffusionAI`](https://github.com/OpenDiffusionAI)
+  - [`github.com/OpenDiffusionAI`](https://github.com/OpenDiffusionAI) > Repositories 
 - Artifact Management
   - [`huggingface.co/opendiffusionai`](https://huggingface.co/opendiffusionai) - for DataSets and Models
-  - `github.com/OpenDiffusionAI` > Repositories > Releases - for Binaries
+  - [`github.com/OpenDiffusionAI`](https://github.com/OpenDiffusionAI) > Repositories > Releases - for Binaries
   - `ghcr.io` - for Container Images
 
 ## Design Decisions

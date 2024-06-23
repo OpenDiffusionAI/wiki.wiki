@@ -18,3 +18,7 @@
   - [`huggingface.co/opendiffusionai`](https://huggingface.co/opendiffusionai) - for DataSets and Models
   - `github.com/OpenDiffusionAI` > Repositories > Releases - for Binaries
   - `ghcr.io` - for Container Images
+
+## Design Decisions
+
+- [[Authentication and Identity in Open Diffusion systems]]

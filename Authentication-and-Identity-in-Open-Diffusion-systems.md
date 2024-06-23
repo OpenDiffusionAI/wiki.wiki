@@ -7,7 +7,8 @@
 
 ### Option 1 - Use a Identity Provider Component
 
-An internal Identity Provider for Open Diffusion Project should be used. (Not evaluated, but few self-hosted OSS options are available: [Authentik](https://github.com/goauthentik/authentik), [Ory Kratos](https://github.com/ory/kratos)).
+An internal Identity Provider for Open Diffusion Project should be used. (Not evaluated, but self-hosted OSS options are available: [Keycloak](
+https://github.com/keycloak/keycloak), [Authentik](https://github.com/goauthentik/authentik), [Ory Kratos](https://github.com/ory/kratos)).
 
 This will allow Open Diffusion to consolidate identities into its internal identity and allow for it to be decoupled from which every (supported) authentication mechanisms the user may use.  It would also insulate us from changes that Google or Discord or others may make in their policies. It would also serve as a common reference across the different services provided by Open Diffusion Systems.
 

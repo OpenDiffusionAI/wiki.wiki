@@ -21,4 +21,4 @@
 
 ## Design Decisions
 
-- [[Authentication and Identity in Open Diffusion systems]]
+- 23/JUN/2024: [[Authentication and Identity in Open Diffusion systems]]

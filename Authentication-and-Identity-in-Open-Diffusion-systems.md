@@ -1,6 +1,7 @@
 - **Authentication and Identity in Open Diffusion systems**
 - Current Decision: **Google Authentication and Identity would be used**
 - Decision On: 23/JUN/2024
+- [Discussion Thread](https://discord.com/channels/1251884204816597093/1254310798151647262)
 
 ## Terminologies and Concepts
 

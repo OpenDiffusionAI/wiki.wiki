@@ -1,6 +1,8 @@
 - [Home](Home)
 - [Mission Statement](Open-Diffusion-Mission-Statement)
 - [Dataset](Dataset)
+  - [External datasets](dataset__external_datasets)
 - [Infra](Infrastructure)
 - [Website](website)
 - [Steering](steering)
+- [AI / ML](AiMl)

@@ -14,6 +14,7 @@ Our wiki is organized into top-level pages, which provide an overview of key top
 
 * **[`#dataset`](wiki/Dataset)**: Get answers to frequently asked questions about our datasets and auto captioning tools.
 * **[`#website`](wiki/Website)**: About the Open Diffusion website and associated tooling.
+* **[`#ai-ml`](wiki/AiMl)**: The main page of the AI/ML team
 
 ### Support Teams
 

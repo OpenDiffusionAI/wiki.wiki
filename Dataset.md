@@ -25,3 +25,9 @@ At the moment, we're not focusing on larger VLMs because, in our specific use ca
 **Dataset Development**
 
 Our dataset will be a diverse collection of image captions, sourced from various models, tools, and human contributors. Once our submission website is live, we'll be able to gather even more data from the community, further enriching our dataset.
+
+### External datasets list
+
+We maintain a list of potential external dataset to review and use at this page:
+
+[Existing datasets links](dataset/external_dataset_list)

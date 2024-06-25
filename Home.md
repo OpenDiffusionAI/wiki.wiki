@@ -27,4 +27,4 @@ Join our community on various platforms:
 
 * [**Reddit**](https://reddit.com/r/open_diffusion): Engage with us on r/Open_Diffusion
 * [**HuggingFace**](https://hf.co/opendiffusionai): Check out our models/datasets @opendiffusionai
-* [**Discord**](https://discord.gg/2rZDJPGJ): Chat with us in the Open Diffusion server
+* [**Discord**](https://discord.gg/MpVYjVAmPG): Chat with us in the Open Diffusion server

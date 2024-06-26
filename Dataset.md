@@ -30,4 +30,4 @@ Our dataset will be a diverse collection of image captions, sourced from various
 
 We maintain a list of potential external dataset to review and use at this page:
 
-[Existing datasets links](dataset/external_dataset_list)
+[Existing datasets links](dataset/external_datasets)

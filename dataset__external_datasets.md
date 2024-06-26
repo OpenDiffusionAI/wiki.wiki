@@ -5,7 +5,7 @@ community :
 
 CC License :
 
-  - [Commun Canvas](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c5): Various Datasets under various CC licences, BLIP-2 Captioned
+  - [Commun Canvas](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c5): 6 datasets under various CC licences, BLIP-2 Captioned
 
 - [Kaggle](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data): Small-Sized Dataset, High Aesthetic Photos, Attribute Captioning
 

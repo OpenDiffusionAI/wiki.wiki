@@ -6,6 +6,7 @@ community :
 CC License :
 
   - [Commun Canvas, Various Datasets under various CC licences, BLIP-2 Captioned](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c)
+
 [CC BY](https://creativecommons.org/licenses/by/4.0), [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0), [CC BY-ND](https://creativecommons.org/licenses/by-nd/4.0), [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0), [CC BY NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0), & [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0)
 
 - [Kaggle, Small-Sized Dataset, High Aesthetic Photos, Attribute Captioning](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data)

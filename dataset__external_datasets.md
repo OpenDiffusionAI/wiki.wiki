@@ -1,6 +1,6 @@
 # External datasets
 
-This page is a collection of open sourced and non synthetic datasets suggested for use by the
+This page is a collection of open sourced, non synthetic datasets suggested for use by the
 community :
 
 CC License :

@@ -1,18 +1,25 @@
 # External datasets
 
-This page is a collection of all the existing datasets suggested for use by the
-community:
+This page is a collection of open sourced and non synthetic datasets suggested for use by the community :
 
-- [22000 example images and prompts for Stable Diffusion 3](https://www.reddit.com/r/StableDiffusion/comments/1dn91v2/22000_example_images_and_prompts_for_stable/)
-  - From Indra's Mirror on discord
-- [Dalle3 1 Million+ High Quality Captions](https://huggingface.co/datasets/ProGamerGov/synthetic-dataset-1m-dalle3-high-quality-captions)
-  - [from reddit post](https://www.reddit.com/r/Open_Diffusion/comments/1dm4hk2/dataset_for_dalle3_1_million_high_quality_captions/)
-- From [a reddit post on r/Open_diffusion](https://www.reddit.com/r/Open_Diffusion/comments/1dk3zu5/list_of_datasets/)
-  - [Small-Sized Dataset, Permissive License, High Aesthetic Photos, WD1.4 Tagging](https://huggingface.co/datasets/ppbrown/pexels-photos-janpf)
-  - [Large-Sized Dataset, Unknown Licenses, LLaMA-3 Captioned](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B)
-  - [Medium-Sized Dataset, CC License, Mid-Quality BLIP-2 Captioned](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c)
-  - [Medium-Sized Dataset, CC License, No Captioning](https://huggingface.co/datasets/fondant-ai/fondant-cc-25m)
-  - [Small-Sized Dataset, Permissive License, High Aesthetic Photos, Attribute Captioning](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data)
-  - [Medium-Sized Dataset, Unknown Licenses, Gemini Captioned](https://huggingface.co/datasets/tomg-group-umd/pixelprose)
-  - [Small or Medium-Sized Dataset, Permissively Licensed, CogVLM Captioned](https://huggingface.co/datasets/ptx0/photo-concept-bucket)
+CC License :
 
+  - [Commun Canvas, Various Datasets under various CC licences, BLIP-2 Captioned](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c)
+[CC BY]([https://creativecommons.org/licenses/by/4.0](https://creativecommons.org/licenses/by/4.0/deed.en)), [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0), [CC BY-ND]([https://creativecommons.org/licenses/by-nd/4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.en)), [CC BY-NC]([https://creativecommons.org/licenses/by-nc/4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.en)), [CC BY NC-SA]([https://creativecommons.org/licenses/by-nc-sa/4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)), & [CC BY-NC-ND]([https://creativecommons.org/licenses/by-nc-nd/4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.en))
+
+- [Kaggle, Small-Sized Dataset, High Aesthetic Photos, Attribute Captioning](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data)
+[CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0)
+
+Permissive Licenses : 
+
+- [Fondant AI, Medium-Sized Dataset, No Captioning](https://huggingface.co/datasets/fondant-ai/fondant-cc-25m)
+
+- [Pexel Photos, Small-Sized Dataset, High Aesthetic Photos, WD1.4 Tagging](https://huggingface.co/datasets/ppbrown/pexels-photos-janpf)
+
+- [Photo Concept Bucket, Small or Medium-Sized Dataset, CogVLM Captioned](https://huggingface.co/datasets/ptx0/photo-concept-bucket)
+
+
+To be determined :
+
+- [Large-Sized Dataset, Unknown Licenses, LLaMA-3 Captioned](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B)
+No other information than : « This work is partially supported by a gift from Adobe, TPU Research Cloud (TRC) program, Google Cloud Research Credits program, AWS Cloud Credit for Research program, Edinburgh International Data Facility (EIDF) and the Data-Driven Innovation Programme at the University of Edinburgh. »

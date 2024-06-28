@@ -2,6 +2,7 @@
 - [Mission Statement](Open-Diffusion-Mission-Statement)
 - [Dataset](Dataset)
   - [External datasets](dataset__external_datasets)
+  - [Dataset__captiontest1](Dataset__captiontest1)
 - Training
   - [Training speed notes](Training__speed-notes)
 - [Infra](Infrastructure)

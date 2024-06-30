@@ -12,4 +12,4 @@
 | [InternVL-Chat-V1.5](https://github.com/OpenGVLab/InternVL)  | | |
 | Paligemma  |  |  |
 | Florence 2  | Describe this image in detail | In this image we can see a painting of a man and a boy fishing in the water. In the background there are trees and sky.  |
-| cogVLM2  |  |  |
+| cogVLM2  | describe the style and content of this picture | In a tranquil lake setting, an elderly man with a white beard and a young boy share a moment of fishing under the golden glow of a setting sun. The man, clad in a blue vest and cap, stands with a fishing pole, while the boy, in a green jacket, stands beside him, holding a fishing rod. The scene is a harmonious blend of warm colors, with the sun's reflection on the water creating a serene atmosphere. The man's gentle smile and the boy's attentive gaze convey a sense of joy and companionship, encapsulating the essence of a peaceful fishing experience. |

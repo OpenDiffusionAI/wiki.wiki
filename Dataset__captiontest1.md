@@ -11,5 +11,5 @@
 | [InternLM-XComposer2-VL](https://github.com/InternLM/InternLM-XComposer)  |   |  |
 | [InternVL-Chat-V1.5](https://github.com/OpenGVLab/InternVL)  |   |  |
 | Paligemma  |  |  |
-| Florence 2  |  |  |
+| Florence 2  | Describe this image in detail | In this image we can see a painting of a man and a boy fishing in the water. In the background there are trees and sky.  |
 | cogVLM2  |  |  |

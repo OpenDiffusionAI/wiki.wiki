@@ -25,6 +25,6 @@ To be determined :
 
 - [UCSC-VLAA/Recap-DataComp-1B](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B)
 "Recap-DataComp-1B is a large-scale image-text dataset that has been recaptioned using an advanced LLaVA-1.5-LLaMA3-8B model to enhance the alignment and detail of textual descriptions"
-However, this is a simple webscrape(?) so probably has no licensing we can use.
+However, this is a simple webscrape("web-crawled image-text pairs from the DataComp-1B dataset") so probably has no licensing we can use.
 
 <br/><br/><br/>If you want more details about each Common Creative License, here are the ones concerning listed datasets : <br/> [CC BY](https://creativecommons.org/licenses/by/4.0), [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0), [CC BY-ND](https://creativecommons.org/licenses/by-nd/4.0), [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0), [CC BY NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0), & [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0)

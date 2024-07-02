@@ -23,7 +23,8 @@ Permissive Licenses :
 
 To be determined :
 
-- [Large-Sized Dataset, Unknown Licenses, LLaMA-3 Captioned](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B)
-No other information than : « This work is partially supported by a gift from Adobe, TPU Research Cloud (TRC) program, Google Cloud Research Credits program, AWS Cloud Credit for Research program, Edinburgh International Data Facility (EIDF) and the Data-Driven Innovation Programme at the University of Edinburgh. »
+- [UCSC-VLAA/Recap-DataComp-1B](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B)
+"Recap-DataComp-1B is a large-scale image-text dataset that has been recaptioned using an advanced LLaVA-1.5-LLaMA3-8B model to enhance the alignment and detail of textual descriptions"
+However, this is a simple webscrape(?) so probably has no licensing we can use.
 
 <br/><br/><br/>If you want more details about each Common Creative License, here are the ones concerning listed datasets : <br/> [CC BY](https://creativecommons.org/licenses/by/4.0), [CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0), [CC BY-ND](https://creativecommons.org/licenses/by-nd/4.0), [CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0), [CC BY NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0), & [CC BY-NC-ND](https://creativecommons.org/licenses/by-nc-nd/4.0)

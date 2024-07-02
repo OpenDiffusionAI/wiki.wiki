@@ -14,7 +14,7 @@ CC License :
 
 Permissive Licenses : 
 
-- [Fondant AI](https://huggingface.co/datasets/fondant-ai/fondant-cc-25m): Medium-Sized Dataset, No Captioning
+- [Fondant AI](https://huggingface.co/datasets/fondant-ai/fondant-cc-25m): 25 million image scrape, No Captioning
 
 - [Pexel Photos](https://huggingface.co/datasets/ppbrown/pexels-photos-janpf): Small-Sized Dataset, High Aesthetic Photos, WD1.4 Tagging
 

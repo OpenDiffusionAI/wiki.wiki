@@ -25,7 +25,7 @@ Our wiki is organized into top-level pages, which provide an overview of key top
 Join our community on various platforms:
 
 * [**Reddit**](https://reddit.com/r/open_diffusion): Engage with us on r/Open_Diffusion
-** The above also houses our original [Mission Statement](https://www.reddit.com/r/Open_Diffusion/comments/1dn7h53/open_diffusion_mission_statement_10/)
+** This also houses our original [Mission Statement](https://www.reddit.com/r/Open_Diffusion/comments/1dn7h53/open_diffusion_mission_statement_10/)
 * [**HuggingFace**](https://hf.co/opendiffusionai): Check out our models/datasets @opendiffusionai
 * [**Discord**](https://discord.gg/MpVYjVAmPG): Chat with us in the Open Diffusion server
 

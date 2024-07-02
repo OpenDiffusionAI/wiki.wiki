@@ -5,9 +5,9 @@ community :
 
 CC License :
 
-  - [Commun Canvas](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c5): 6 datasets under various CC licences, BLIP-2 Captioned
+  - [Common Canvas](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c5): 6 datasets under various CC licences, BLIP-2 Captioned
 
-- [Kaggle](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data): Small-Sized Dataset, High Aesthetic Photos, Attribute Captioning
+- [pexels-110k-768p-min-jpg](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data): 110k image 768p res, High Aesthetic Photos, Attribute Captioning
 
 - [Megalith10](https://huggingface.co/datasets/madebyollin/megalith-10m): Megalith-10m is a dataset of ~10 million links to Flickr images that were categorized as "photo" with license info of (basically CC or public domain)
 

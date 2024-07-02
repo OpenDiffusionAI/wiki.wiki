@@ -9,6 +9,8 @@ CC License :
 
 - [Kaggle](https://www.kaggle.com/datasets/innominate817/pexels-110k-768p-min-jpg/data): Small-Sized Dataset, High Aesthetic Photos, Attribute Captioning
 
+- [Megalith10](https://huggingface.co/datasets/madebyollin/megalith-10m): Megalith-10m is a dataset of ~10 million links to Flickr images that were categorized as "photo" with license info of (basically CC or public domain)
+
 
 Permissive Licenses : 
 

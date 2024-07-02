@@ -1,6 +1,6 @@
 # Welcome to The Open Diffusion Wiki
 
-# About us
+## About us
 
 The goal of Open Diffusion is to bring together community members to create Open Source resources and models for all generative AI creators to freely use. Unrestricted, uncensored models built by the community with the single purpose of being as good as they can be. Websites and tools built and run by the community to assist on every step of the AI workflow, from dataset collection to crowd-sourced training.
 

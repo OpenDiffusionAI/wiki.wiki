@@ -13,5 +13,7 @@ They should also adhere as much as possible to existing standards of naming, rat
 
 * shot type: (medium,full,headshot, etc, etc)
 * makeup: bareface, evening, ...
+* facing: left, right, up, down, away from viewer, facing viewer
+* looking:  (same words as facing but specifically about the eyes)
 * pose(s): (be creative here. Need lots of potentially overlapping items)
 * ?? what else ??

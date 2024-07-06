@@ -10,11 +10,11 @@ Ideally, we would want all of these things in ALL our human based dataset images
 Things mentioned here should be things of interest to all human based photos
 They should also adhere as much as possible to existing standards of naming, rather than inventing our own, when possible.
 
-With that in mind, use the danbooru site’s autocomplete search to standardize wording. For example, “facing “ completes to “viewer”, not camera 
+With that in mind, try using the danbooru site’s autocomplete search to standardize wording. For example, “facing “ completes to “viewer”, not camera 
 
 
-* shot type: (medium,full,headshot, etc, etc)
-* makeup: bareface, evening, ...
+* shot type: (medium,full,headshot, etc, etc. we need full list here)
+* makeup: “bareface”(or should we use “no makeup”?), “evening makeup”(?), ...
 * facing: left, right, up, down, away from viewer, facing viewer
 * looking:  (same words as facing but specifically about the eyes)
 * pose(s): (be creative here. Need lots of potentially overlapping items)

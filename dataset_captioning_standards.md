@@ -14,11 +14,16 @@ With that in mind, try using the danbooru site’s autocomplete search to standa
 
 
 * shot type: (medium,full,headshot, etc, etc. we need full list here)
+* physical identity: ethnicity, male/female/“nonbimary person”. Eg: “Asian male”. 
+white=> caucasian. black => african 
 * makeup: “bareface”(or should we use “no makeup”?), “evening makeup”(?), ...
 * facing: left, right, up, down, away from viewer, facing viewer
 * looking:  (same words as facing but specifically about the eyes)
 * pose(s): (be creative here. Need lots of potentially overlapping items)
 * hair: length type color 
 eg: “long wavy brown hair”, “short curly blue hair”
+
+* clothes:  (could be a rabbit hole,  but at least give basic colors?)
+If there is a clear fashion style, mention it. If their clothes indicate an occupation, mention it. 
 
 * ?? what else ??

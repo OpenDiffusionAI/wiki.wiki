@@ -18,4 +18,7 @@ With that in mind, use the danbooru site’s autocomplete search to standardize 
 * facing: left, right, up, down, away from viewer, facing viewer
 * looking:  (same words as facing but specifically about the eyes)
 * pose(s): (be creative here. Need lots of potentially overlapping items)
+* hair: length type color 
+eg: “long wavy brown hair”, “short curly blue hair”
+
 * ?? what else ??

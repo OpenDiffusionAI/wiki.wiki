@@ -27,3 +27,6 @@ eg: “long wavy brown hair”, “short curly blue hair”
 If there is a clear fashion style, mention it. If their clothes indicate an occupation, mention it. 
 
 * ?? what else ??
+
+
+We need a sample image with proper captions here. 

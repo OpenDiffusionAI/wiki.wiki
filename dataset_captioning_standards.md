@@ -5,7 +5,7 @@ Note: This document is currently not yet an official standard, but a work in pro
 # Manual(?) captioning standards
 
 Ideally, we would want all of these things in ALL our human based dataset images.
-"Ideally" for AI, but 100% for all manually captioned images.
+"Ideally" for AI captioned ones as well, but 100% for all manually captioned images.
 
 Things mentioned here should be things of interest to all human based photos
 They should also adhere as much as possible to existing standards of naming, rather than inventing our own, when possible.

@@ -10,6 +10,8 @@ Ideally, we would want all of these things in ALL our human based dataset images
 Things mentioned here should be things of interest to all human based photos
 They should also adhere as much as possible to existing standards of naming, rather than inventing our own, when possible.
 
+With that in mind, use the danbooru aite’s autocomplete search to standardize wording. For example, “facing “ completes to “viewer”, not camera 
+
 
 * shot type: (medium,full,headshot, etc, etc)
 * makeup: bareface, evening, ...

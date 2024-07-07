@@ -5,6 +5,7 @@ This page is to list reasons why we would want multiple models with strict rules
 
 Our current direction is to have at least two basic models:
 
+(names are open to change)
 1. "base" -- No full nudity
 2. "standard" -- the "everything" model
 

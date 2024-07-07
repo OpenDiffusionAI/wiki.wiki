@@ -38,7 +38,9 @@ The following caption categories are proposed to have fixed, approved-values-onl
     looking 
     facing
     hair color/length/style
-     (this is important, because along with fixed words to use, we need to actually DEFINE what constitutes "long", "short", etc. Otherwise there will be disagreement)
+     (this is important, because along with fixed words to use,
+      we need to actually DEFINE what constitutes "long", "short", etc.
+      Otherwise there will be disagreement)
 
 # Examples
 

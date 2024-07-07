@@ -28,5 +28,18 @@ If there is a clear fashion style, mention it. If their clothes indicate an occu
 
 * ?? what else ??
 
+# Fixed definitions
+
+The following caption categories are proposed to have fixed, approved-values-only:
+
+    gender
+    ethnicity
+    camera shot
+    looking 
+    facing
+    hair color/length/style
+     (this is important, because along with fixed words to use, we need to actually DEFINE what constitutes "long", "short", etc. Otherwise there will be disagreement)
+
+# Examples
 
 We need a sample image with proper captions here. 

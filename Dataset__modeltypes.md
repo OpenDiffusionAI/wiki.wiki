@@ -16,5 +16,5 @@ There are multiple reasons to provide a model with guaranteed 100% zero nudity. 
 
 1. So that the model could be used in education
 2. So that the model could be used comfortably by hobbyists with children or other roommates
-3. So that the model could be used to host commercial services, with zero risk of liability there
+3. So that the model could be used to host public facing commercial (or free!) services, with zero risk of liability there
 

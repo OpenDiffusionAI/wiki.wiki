@@ -6,7 +6,7 @@ This page is to list reasons why we would want multiple models with strict rules
 Our current direction is to have at least two basic models:
 
 (names are open to change)
-1. "base" -- No full nudity
+1. "base" -- No full nudity. Most likely classic USA "PG" rating.
 2. "standard" -- The "everything" model
 
 It is presumed that the "standard" model will be built on top of the base model, and will include some amount of nsfw content. Exact amount and methods of tagging are still under discussion

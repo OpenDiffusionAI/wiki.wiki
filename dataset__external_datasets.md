@@ -28,7 +28,7 @@ community :
 
 - [Fondant AI](https://huggingface.co/datasets/fondant-ai/fondant-cc-25m): 25 million image scrape, No Captioning
 
-- [Pexel 130k subset](https://huggingface.co/datasets/ppbrown/pexels-photos-janpf): 130k images at highres (8k), Manyu Aesthetic Photos, WD1.4 Tagging. Originally purposed for "pre-training"
+- [Pexel 130k subset](https://huggingface.co/datasets/ppbrown/pexels-photos-janpf): 130k images at highres (8k), Many Aesthetic Photos, WD1.4 Tagging. Originally purposed for "pre-training"
 
 - [Photo Concept Bucket](https://huggingface.co/datasets/ptx0/photo-concept-bucket): Over 500k images Dataset, CogVLM Captioned.Already indexed by assorted categories.
 

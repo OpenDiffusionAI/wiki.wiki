@@ -7,7 +7,7 @@ community :
 
 ### Sites
 
-  - [stocksnap.io](https://stocksnap.io/)
+  - [stocksnap.io](https://stocksnap.io/) A relatively small site compared to pexels. But fully CC0 license!
 
 ### Datasets
 

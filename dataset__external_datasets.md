@@ -3,7 +3,13 @@
 This page is a collection of open sourced, non synthetic datasets suggested for use by the
 community :
 
-CC License :
+## CC License :
+
+### Sites
+
+  - [stocksnap.io](https://stocksnap.io/)
+
+### Datasets
 
   - [Common Canvas](https://huggingface.co/collections/common-canvas/commoncatalog-6530907589ffafffe87c31c5): 6 datasets under various CC licences, BLIP-2 Captioned
 
@@ -12,7 +18,13 @@ CC License :
 - [Megalith10](https://huggingface.co/datasets/madebyollin/megalith-10m): Megalith-10m is a dataset of ~10 million links to Flickr images that were categorized as "photo" with license info of (basically CC or public domain)
 
 
-Permissive Licenses : 
+## Permissive Licenses : 
+
+### Sites
+
+  - [pexels.com](https://pexels.com)
+
+### Datasets
 
 - [Fondant AI](https://huggingface.co/datasets/fondant-ai/fondant-cc-25m): 25 million image scrape, No Captioning
 
@@ -21,7 +33,7 @@ Permissive Licenses :
 - [Photo Concept Bucket](https://huggingface.co/datasets/ptx0/photo-concept-bucket): Over 500k images Dataset, CogVLM Captioned.Already indexed by assorted categories.
 
 
-To be determined :
+## To be determined :
 
 - [UCSC-VLAA/Recap-DataComp-1B](https://huggingface.co/datasets/UCSC-VLAA/Recap-DataComp-1B)
 "Recap-DataComp-1B is a large-scale image-text dataset that has been recaptioned using an advanced LLaVA-1.5-LLaMA3-8B model to enhance the alignment and detail of textual descriptions"

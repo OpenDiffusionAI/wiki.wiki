@@ -17,6 +17,8 @@ community :
 
 - [Megalith10](https://huggingface.co/datasets/madebyollin/megalith-10m): Megalith-10m is a dataset of ~10 million links to Flickr images that were categorized as "photo" with license info of (basically CC or public domain)
 
+- [AI captioned Metalith10](https://huggingface.co/datasets/aipicasso/megalith-10m-florence2): Someone took the above dataset and ran florence-2 over the whole thing.
+
 
 ## Permissive Licenses : 
 
